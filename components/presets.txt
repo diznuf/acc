@@ -1,0 +1,19 @@
+const PRESET_ACCESSORIES = [
+  "Attelage Remorque Van/Pano",
+  "Barres de toit noir Van/Pano",
+  "Jeu Tapis Van",
+  "Jeu Tapis Pano",
+  "Tapis de coffre Pano",
+  "Tapis de coffre Van",
+  "Alarme Van/Pano",
+  "Elargisseur d'aile Van/Pano",
+  "MarchePied Van/Pano",
+  "Compresseur Van/Pano",
+  "Tapis tableau de bord Van/Pano",
+  "Bache Panorama",
+  "Camera Van",
+  "Extincteur Van/Pano",
+  "Pare Soleil Van/Pano",
+  "Baguette de malle Van/Pano",
+  "Jeu Tapis Fiat 500"
+]
